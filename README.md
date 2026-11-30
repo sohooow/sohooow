@@ -16,11 +16,11 @@ I help partners design and build cloud solutions on Azure, with a background in 
 ---
 
 ## 💻 Skills
-**Cloud & DevOps:** Microsoft Azure, Docker, Kubernetes, CI/CD, Grafana, Prometheus, NexSlice
-**Programming & Frameworks:** Python, C++, C, Java, Bash, PHP, Dart, Flutter, Flask, Django, React, Tailwind CSS, HTML, CSS, JavaScript
-**Networking:** CCNA-level fundamentals (IP addressing, subnetting, VLANs, OSPF/RIP, switching, NAT, DHCP, TCP/IP, OSI), cellular & optical networks, SDN, NETCONF, SNMP, YANG Suite
-**Databases & Backend:** MySQL, SQLite, Supabase, Firebase
-**Version Control:** Git, GitHub
+- **Cloud & DevOps:** Microsoft Azure, Docker, Kubernetes, CI/CD, Grafana, Prometheus, NexSlice
+- **Programming & Frameworks:** Python, C++, C, Java, Bash, PHP, Dart, Flutter, Flask, Django, React, Tailwind CSS, HTML, CSS, JavaScript
+- **Networking:** CCNA-level fundamentals (IP addressing, subnetting, VLANs, OSPF/RIP, switching, NAT, DHCP, TCP/IP, OSI), cellular & optical networks, SDN, NETCONF, SNMP, YANG Suite
+- **Databases & Backend:** MySQL, SQLite, Supabase, Firebase
+- **Version Control:** Git, GitHub
 
 ---
 
